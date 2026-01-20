@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+ html,body{
+     width: 100%;
+     height: 100%;
+
+ }
+  
+    
+  #navbar  {
+    display: flex;
+    align-items: center;
+    
+    position: relative;
+    top: 0px;
+    
+    
+  }
+  #navbar::before{
+        content: "";
+        background-color: black;
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        z-index: -1;
+        opacity: 0.4;
+        top: 0px;
+        left: 0px;
+
+
+  }
+  .logo{
+   margin: 5px 10px;
+  }
+  .logo img{
+    margin: 5px 15px;
+    height: 56px;
+     border-radius:20px ;
+     
+     
+
+     
+  }
+  .buttton{
+    display: flex;
+  }
+  #navbar ul{
+    display: flex;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+  }
+  #navbar ul li{
+    list-style: none;
+    font-size: 1.3rem;
+
+  }
+  #navbar ul li a{
+    color: white;
+      display: block;
+      padding: 3px 22px;
+      border-radius: 20px;
+      text-decoration:none ;
+
+
+  }
+#navbar ul li a:hover{
+    color: black;
+    background-color: white;
+      
+
+
+  }
+  /* Home-sectiion */
+  #home{
+    display: flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    justify-content: center;
+    align-items: center;
+    height: 380px;
+
+  }
+ #home::before{
+    content: "";
+        background-image: url("bankground\ img\ .jpg") ;
+        position: absolute;
+        height: 460px;
+        width: 100%;
+        z-index: -1;
+        opacity: 0.89;
+        top: 0px;
+        left: 0px;
+
+     
+  }
+  #home h1{
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+    font-family:Arial, Helvetica, sans-serif;
+  }
+  .h-primary{
+    font-size: 2.8rem;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+      
+
+  }
+  #home p{ 
+    color: white;
+  }
+  .h-secondary{
+    font-size: 2.3rem;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+  }
+  .btn{
+     padding: 6px 20px;
+     border: 2px solid white;
+     background-color:brown ;
+     color: white;
+     margin: 17px;
+     font-size:1.5rem ;
+     border-radius: 10px;
+     cursor: pointer;
+
+
+
+  }
+  
+  /* services-container */
+.center{
+text-align: center;
+} 
+.services{
+  margin: 34px;
+  display: flex;
+  
+  
+
+
+}
+.services .box{
+  border: 2px solid brown;
+  padding:15px ;
+  margin:25px 55px ;
+  border-radius:23px ;
+  background-color: rgb(232, 227, 227);
+   text-align: center;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   margin-bottom:20px ;
+
+
+}
+.services .box img{
+  height:160px ;
+    
+
+
+}
+.client-section{
+   /* height:344px ; */
+   position: relative;
+    
+
+
+}
+
+.client-section::before{
+   content:"" ;
+     position:absolute;
+  
+     width: 100%;
+     height: 100%;
+     z-index: -1;
+     opacity: 0.3;
+
+     
+
+}
+.client{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+
+}
+.client img{
+  height:124px ;
+}
+.contact{
+     position: relative;
+     
+   
+}
+.contact::before{
+  content:"" ;
+     position: absolute;
+     background: url("imgcontact.jpg");
+      width: 100%;
+         height: 100%;
+         z-index: -1;
+         opacity:0.7 ;
+         
+
+
+}
+ .contact-box{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding-bottom: 34px ;
+   
+
+ }
+
+  .contact-box input,
+  .contact-box textarea {
+    width: 100%;
+    padding: 0.5rem ;
+    border-radius:9px ;
+font-size: 1.1rem;
+  }
+  .contact-box form{
+    width: 40%;
+
+  }
+.contact-box label{
+    width: 1.3rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+
+  
+footer{
+  background-color: black;
+   color: white;
+   padding:9px 20px ;
+}
+  
+ 
